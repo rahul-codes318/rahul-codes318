@@ -1,16 +1,40 @@
-## Hi there 👋
+Hi there! 👋 I'm Rahul
 
-<!--
-**rahul-codes318/rahul-codes318** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 About Me
+
+- 🌱 Currently learning Python and Data Structures & Algorithms.
+- 📚 Participating in a 100 Days Python DSA Program (2026–2027).
+- 💡 Interested in Full Stack Development and AI.
+- 🎯 Focused on improving my problem-solving and programming skills.
+
+🛠️ Technologies I'm Learning
+
+- Python
+- Git & GitHub
+- HTML & CSS
+- Java
+
+📅 100 Days of Python DSA
+
+This repository documents my learning journey, daily coding practice, and problem-solving progress.
+
+Progress: Day 0 / 100
+
+🎯 Goals
+
+- Strengthen programming fundamentals.
+- Improve logical thinking.
+- Practise Data Structures & Algorithms.
+- Build real-world projects.
+
+📫 Connect With Me
+
+- GitHub: "rahul-codes318" (https://github.com/rahul-codes318)
+
+---
+
+Learning every day. Improving one step at a time.
